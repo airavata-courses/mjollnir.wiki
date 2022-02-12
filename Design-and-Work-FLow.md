@@ -15,8 +15,12 @@ Please click on the following link to look at the Napkin Diagram and Architectur
 <img width="486" alt="Architecture" src="https://user-images.githubusercontent.com/87549236/153728211-b1652dd2-5884-4f95-822a-06316e448101.png">
 
 
-###### Front End UI: React JS
+###### [Front End UI: React JS](https://github.com/airavata-courses/mjollnir/tree/main/ads-frontend)
 
-###### API Gateway: Express.js
+###### [API Gateway: Express.js](https://github.com/airavata-courses/mjollnir/tree/main/api-gateway)
 
-###### Services: Java, Python
+###### [User Authentication Service: Java](https://github.com/airavata-courses/mjollnir/tree/main/user-service)
+
+###### [Radar Locations Services: Java](https://github.com/airavata-courses/mjollnir/tree/main/user-service/src/main/java/com/example/demo/service)
+
+###### [Data Retrieval Service: Python](https://github.com/airavata-courses/mjollnir/tree/main/data-retrival-service)
