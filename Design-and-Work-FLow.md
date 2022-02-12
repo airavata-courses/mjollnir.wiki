@@ -1,5 +1,20 @@
+**PROJECT ARCHITECTURE FLOW**
+
+The project comprises of 3 services one each for user authentication, to fetch Radar locations with the ID and to fetch the NEXRAD AWS data and encode it into Base64 encode.
+
 Please click on the following link to look at the Napkin Diagram and Architecture flow of the project.
 
 [Napkin Diagram](https://github.com/airavata-courses/mjollnir/blob/main/Napkin%20Diagram.png)
+<img width="602" alt="Napkin Diagram" src="https://user-images.githubusercontent.com/87549236/153728218-354ef0f6-3dc0-453a-8395-3a0d073a45b4.png">
 
-[Architecture](https://github.com/airavata-courses/mjollnir/blob/main/Architecture.png)
+
+
+[Architecture](![](https://github.com/airavata-courses/mjollnir/blob/main/Architecture.png))
+<img width="486" alt="Architecture" src="https://user-images.githubusercontent.com/87549236/153728211-b1652dd2-5884-4f95-822a-06316e448101.png">
+
+
+###### Front End UI: React JS
+
+###### API Gateway: Express.js
+
+###### Services: Java, Python
