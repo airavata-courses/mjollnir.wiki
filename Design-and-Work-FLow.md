@@ -12,7 +12,7 @@ Please click on the following link to look at the Napkin Diagram and Architectur
 
 [Architecture](https://github.com/airavata-courses/mjollnir/blob/main/Architecture.png)
 
-<img width="486" alt="Architecture" src="https://user-images.githubusercontent.com/87549236/153728211-b1652dd2-5884-4f95-822a-06316e448101.png">
+<img width="815" alt="Architecture1" src="https://user-images.githubusercontent.com/87549236/154653539-10301806-5d25-45fa-9104-fbd91f3e5542.png">
 
 
 ###### [Front End UI: React JS](https://github.com/airavata-courses/mjollnir/tree/main/ads-frontend)
