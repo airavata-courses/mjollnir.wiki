@@ -19,13 +19,13 @@ docker run -it -p 27017:27017 mongo:4.0.4
 
 docker run -it -p 8080:8080 kartheekj59/mjollnir-user-service:latest
 
-2. Data Retrieval Service
+# Data Retrieval Service
 
 Data Retrieval service
 
 docker run -it -p 8000:8000 kartheekj59/mjollnir-data-retieval-service:latest
 
-3. Api Gateway service
+# Api Gateway service
 
 Run ApiGateway service locally without docker
 
@@ -37,7 +37,7 @@ npm install
 
 node index.js
 
-UI
+# UI
 
 UI: Run locally without docker
 
