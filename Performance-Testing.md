@@ -30,6 +30,21 @@ The following graphs are created for this service.
 <img width="950" alt="jp@gc - Response Times vs Threads" src="https://user-images.githubusercontent.com/87549236/157171451-9c59cc38-1905-4b60-940b-cf6f8dcad772.png">
 <img width="950" alt="jp@gc - Transactions per Second" src="https://user-images.githubusercontent.com/87549236/157171457-c370b532-955f-425e-ad13-d8d57df53fd5.png">
 
+# Observations
+The throughput increased as there has been steady raise in load, and the response latency time dropped, as did the response time. 
+
+We were able to get better performance, by generating more replicas of the services.
+
+System capability: when users = 500 Ramp-up time =10s loop count =10 we received an error % of 0% 
+
+<img width="990" alt="Summary Report-500" src="https://user-images.githubusercontent.com/87549236/157172648-8fcd892a-db40-4440-b3dd-a222117e30fe.png">
+
+when users = 1000 Ramp-up time =10s loop count =10 we received an error % of 38.33%
+
+<img width="990" alt="Summary Report-1000" src="https://user-images.githubusercontent.com/87549236/157172691-206253ae-8852-44ba-b20d-2e90eac4ed83.png">
+![Summary Report-1000 - pods2](https://user-images.githubusercontent.com/87549236/157172717-9ddace4c-8148-49c5-ba63-a614286c3b8f.png)
+
+
 
 
 
