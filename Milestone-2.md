@@ -13,6 +13,11 @@ In this milestone, along with our major goal which is to autoscale the applicati
 We did load testing using Jmeter. We tested the maximum throughput of different ramp-up times for each service with 1,3,5 replicas.
 
 # Contribution
+
+Every single member of the team contributed equally in completing  this milestone. 
+
 Sri Satya Sai Pavan Nidadavolu - Kubernetes Setup, Performance testing, Fixing bug issues in Front End
+
 Krishna Vamsi Guntupalli - Kubernetes Setup, Load Testing, fixing bug issues in User Authentication Service
-Venkata Kartheek Janapati - Kubernetes Setup, Fixing bug issues in Data Retrieval Service and API Gateway
+
+Venkata Kartheek Janapati - Kubernetes Setup, Fixing bug issues in Data Retrieval Service and API Gateway, documentation
