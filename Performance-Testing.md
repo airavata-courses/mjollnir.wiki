@@ -48,8 +48,3 @@ when users = 1000 Ramp-up time =10s loop count =10 we received an error % of 38.
 As a result, we found that our system can manage a maximum of 750 people. By using two copies, we were able to improve system speed and reduce error percent to 5.04 percent.
 
 <img width="990" alt="Summary Report-1000 - pods2" src="https://user-images.githubusercontent.com/87549236/157172910-8b936aae-c999-4b9a-a68d-7cd5d4022365.png">
-
-
-
-
-
