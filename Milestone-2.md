@@ -1,2 +1,2 @@
 # GOAL:
-To find the limits of the application built in Milestone-1. All the microservices need to be dockerized and have to be auto-scaled, replicated based on the load.
+In this milestone, along with our major goal which is to autoscale the application, we also found and tried to fix the limitations of our application created as part of milestone-1.
