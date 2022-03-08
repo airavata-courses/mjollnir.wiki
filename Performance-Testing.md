@@ -12,7 +12,7 @@ The following graphs are created for this service.
 <img width="942" alt="jp@gc - Response Times vs Threads" src="https://user-images.githubusercontent.com/87549236/157170807-e8bb1ddd-db02-4370-88fa-7ff39769cae8.png">
 <img width="982" alt="jp@gc - Transactions per Second" src="https://user-images.githubusercontent.com/87549236/157170822-45b76cc8-9486-43a2-aeae-b49333e6d37f.png">
 
-# User Service
+# User Authentication Service
 The following graphs are created for this service.
 [1. Throughput vs load, 2. Response latency vs time, 3. Response time vs threads, 4. transactions per sec]
 
@@ -20,6 +20,16 @@ The following graphs are created for this service.
 <img width="950" alt="jp@gc - Response Latencies Over Time" src="https://user-images.githubusercontent.com/87549236/157171051-2cfca0eb-5ea1-40ff-b06b-9605197fc9e9.png">
 <img width="950" alt="jp@gc - Response Times vs Threads" src="https://user-images.githubusercontent.com/87549236/157171064-8143eb43-ae3f-4654-9cb3-f60cfb94f78c.png">
 <img width="950" alt="jp@gc - Transactions per Second" src="https://user-images.githubusercontent.com/87549236/157171082-554f8f02-78d5-4a9d-bcef-debaeb1742fe.png">
+
+# Stations Service
+The following graphs are created for this service.
+[1. Throughput vs load, 2. Response latency vs time, 3. Response time vs threads, 4. transactions per sec]
+
+<img width="950" alt="jp@gc - Bytes Throughput Over Time" src="https://user-images.githubusercontent.com/87549236/157171420-6aca11b7-34da-49c1-9933-c251195cd4e2.png">
+<img width="950" alt="jp@gc - Response Latencies Over Time" src="https://user-images.githubusercontent.com/87549236/157171439-593462f4-badd-4a0f-a367-987d8353556a.png">
+<img width="950" alt="jp@gc - Response Times vs Threads" src="https://user-images.githubusercontent.com/87549236/157171451-9c59cc38-1905-4b60-940b-cf6f8dcad772.png">
+<img width="950" alt="jp@gc - Transactions per Second" src="https://user-images.githubusercontent.com/87549236/157171457-c370b532-955f-425e-ad13-d8d57df53fd5.png">
+
 
 
 
