@@ -35,4 +35,4 @@ Sri Satya Sai Pavan Nidadavolu - Kubernetes Setup, Performance testing, Fixing b
 
 Krishna Vamsi Guntupalli - Kubernetes Setup, Load Testing, fixing bug issues in User Authentication Service
 
-Venkata Kartheek Janapati - Kubernetes Setup, Fixing bug issues in Data Retrieval Service and API Gateway, documentation
+Venkata Kartheek Janapati - Kubernetes Setup, Fixing bug issues in Data Retrieval Service and API Gateway, documentation.
