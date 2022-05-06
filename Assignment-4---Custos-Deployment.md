@@ -1,6 +1,7 @@
 We give all the credits for the deployment of custos to the teams Terra, CloudElves, DSDummies, Scapsulators. If not their documentation we would not have able to complete this. We used 1 master node and 1 worker node.
 
-<img width="738" alt="Screen Shot 2022-05-06 at 2 48 34 AM" src="https://user-images.githubusercontent.com/87549236/167107961-57b3c097-4163-4f1f-bc6a-6587a9aa63db.png">
+<img width="721" alt="Screen Shot 2022-05-06 at 2 48 34 AM" src="https://user-images.githubusercontent.com/87549236/167108225-1b871fb3-0f77-4155-a300-3f3e5f105661.png">
+
 
 <img width="442" alt="Screen Shot 2022-05-06 at 3 10 44 AM" src="https://user-images.githubusercontent.com/87549236/167107973-4e2cbf5b-71a1-450b-b2b3-05b68b264ca3.png">
 
