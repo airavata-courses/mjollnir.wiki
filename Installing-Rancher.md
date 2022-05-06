@@ -88,3 +88,14 @@ inginx-ngress-controller with a type Load balancer can be observed after running
 ```
 kubectl get services  -n ingress-nginx
 ```
+
+Then there is high chance that an issue might occur, which a certificate error while trying to access the URL. Run the following commands to resolve the issue.
+
+```
+helm delete ingress-nginx -n ingress-nginx
+kubectl get all -n ingress-nginx
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
+kubectl get all -n ingress-nginx
+```
+
+try to find the node port, which might have been changed because of the reinstallation of nginx-ingress service (which is done by running the above commands).
