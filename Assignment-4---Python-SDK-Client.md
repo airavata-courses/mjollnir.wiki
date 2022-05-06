@@ -152,9 +152,9 @@ def register_users(users):
 print("register_users method is defined")
 ```
 OUTPUT
-
+```
 register_users method is defined
-
+```
 TESTING
 ```
 users = [
@@ -218,11 +218,11 @@ Registering user: abigaill
 Registering user: adalee
 ```
 
-Create groups
+#### Create groups
 
-Admin group
-Read only admin group
-Gateway users group
+* Admin group
+* Read only admin group
+* Gateway users group
 
 ```
 def create_groups(groups):
@@ -307,11 +307,11 @@ Creating group: Gateway User
 Created group id of Gateway User: gateway_user_1f02cbf8-e9ae-4f9d-b9c8-e11349212741
 ```
 
-Alocate users to groups
+#### Alocate users to groups
 
-Admin : alice, audery
-Read only admin : sophia,abelota
-Gateway User : abgaill, adalee
+* Admin : alice, audery
+* Read only admin : sophia,abelota
+* Gateway User : abgaill, adalee
 
 ```
 def allocate_users_to_groups(user_group_mapping):
@@ -333,9 +333,9 @@ print("allocate_users_to_groups method is defined")
 ```
 
 OUTPUT
-
+```
 allocate_users_to_groups method is defined
-
+```
 Testing
 ```
 user_group_mapping = [
@@ -375,7 +375,7 @@ OUTPUT
 ```
 Assigning user alice to group Admin { "status": true } Assigning user audrey to group Admin { "status": true } Assigning user sophia to group Read Only Admin { "status": true } Assigning user abelota to group Read Only Admin { "status": true } Assigning user abigaill to group Gateway User { "status": true } Assigning user adalee to group Gateway User { "status": true }
 ```
-Create group hierarchy
+#### Create group hierarchy
 
 Assign Admin group as a child of Read Only Admin group
 ```
@@ -394,9 +394,9 @@ print("allocate_child_group_to_parent_group method is defined")
 ```
 
 OUTPUT
-
+```
 allocate_child_group_to_parent_group method is defined
-
+```
 Testing
 ```
 child_gr_parent_gr_mapping = [
@@ -416,10 +416,10 @@ OUTPUT
 
 Assigning child group Admin to parent group Read Only Admin
 
-Create Permissions
+#### Create Permissions
 
-WRITE
-READ
+* WRITE
+* READ
 
 ```
 def create_permissions(permissions):
@@ -437,9 +437,9 @@ print("create_permissions method is defined")
 ```
 
 OUTPUT
-
+```
 create_permissions method is defined
-
+```
 Testing
 
 ```
@@ -467,7 +467,7 @@ Creating permission READ
 Creating permission WRITE
 ```
 
-Create entity type
+#### Create entity type
 
 Categorization of entities (digital objects) you want to share
 
@@ -490,9 +490,9 @@ print("create_entity_types method is defined")
 ```
 
 OUTPUT
-
+```
 create_entity_types method is defined
-
+```
 Testing
 ```
 entity_types = [
