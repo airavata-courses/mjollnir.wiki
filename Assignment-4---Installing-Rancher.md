@@ -99,3 +99,5 @@ kubectl get all -n ingress-nginx
 ```
 
 try to find the node port, which might have been changed because of the reinstallation of nginx-ingress service (which is done by running the above commands).
+
+Then we setup Kubernetes cluster using rancher by following the steps neatly documented by team Terra. [Click Here](https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher) for the documentation.
