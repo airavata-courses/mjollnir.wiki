@@ -7,9 +7,9 @@ Requested for Tenant approval
 Used a Python SDK client to setup Custos testing, and then used the following:
 
 Install Custos python SDK
-
+```
 pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple custos-sdk==1.0.18
-
+```
 Setup Custos clients
 
 User management client
@@ -17,6 +17,7 @@ Group management client
 Resource secret management client
 Sharing management client
 Identity management client
+```
 import os
 import json
 import random, string
@@ -68,16 +69,19 @@ try :
 except Exception as e:
   raise e
   print("Custos Id and Secret may wrong "+ str(e))
+```
+
 OUTPUT
-
+```
 Successfully configured all custos clients
+```
+### Sharing use case
 
-Sharing usecase
+### Verify user
 
-####Verfy user
-
-Get admin user
-Update admin user profie
+* Get admin user
+* Update admin user profile
+```
 def verifiy_user(login_user_id,login_user_password):
     print("Login user "+ login_user_id)
     login_reponse = identity_management_client.token(token=b64_encoded_custos_token, username=login_user_id, password=login_user_password, grant_type='password')
@@ -94,19 +98,23 @@ def verifiy_user(login_user_id,login_user_password):
     print(" User  "+ login_user_id + " successfully logged in and updated profile")
 
 print("verifiy_user method is defined")
+```
+
 OUTPUT
-
+```
 verifiy_user method is defined
-
-Checking implementation
-
+```
+### Checking implementation
+```
 try:
   verifiy_user(admin_user_name,admin_password)
   print("Successfully verified user")
 except Exception as e:
   print("verifiy_user is not defined or user may not be created  in the teanant"+ str(e))
-OUTPUT
+```
 
+OUTPUT
+```
 Login user vgadag@iu.edu
 Login response:  {
   "session_state": "5ba796e3-57ab-4cc6-a71f-b22645c737f6",
@@ -122,16 +130,33 @@ Login response:  {
  Updating user profile...  
  User  vgadag@iu.edu successfully logged in and updated profile
 Successfully verified user
+```
+
+
 Register new users
-
-def register_users(users): for user in users: print("Registering user: " + user['username']) try: user_management_client.register_user(token=b64_encoded_custos_token, username=user['username'], first_name=user['first_name'], last_name=user['last_name'], password=user['password'], email=user['email'], is_temp_password=False) user_management_client.enable_user(token=b64_encoded_custos_token, username=user['username']) except Exception: print("User may be already exist") print("register_users method is defined")
-
+```
+def register_users(users):
+    for user in users:
+        print("Registering user: " + user['username'])
+        try:
+          user_management_client.register_user(token=b64_encoded_custos_token,
+                                             username=user['username'],
+                                             first_name=user['first_name'],
+                                             last_name=user['last_name'],
+                                             password=user['password'],
+                                             email=user['email'],
+                                             is_temp_password=False)
+          user_management_client.enable_user(token=b64_encoded_custos_token, username=user['username'])
+        except Exception:
+          print("User may be already exist")
+print("register_users method is defined")
+```
 OUTPUT
 
 register_users method is defined
 
 TESTING
-
+```
 users = [
     {
         'username': 'alice',
@@ -181,19 +206,25 @@ try:
  register_users(users)
 except Exception:
  print("please defined method register_users")
-OUTPUT
+```
 
+OUTPUT
+```
 Registering user: alice
 Registering user: audrey
 Registering user: sophia
 Registering user: abelota
 Registering user: abigaill
 Registering user: adalee
+```
+
 Create groups
 
 Admin group
 Read only admin group
 Gateway users group
+
+```
 def create_groups(groups):
     for group in groups:
       try:
@@ -211,12 +242,14 @@ def create_groups(groups):
         print(e)
         print("Group may be already created")
 print("create_groups method is defined")
+```
+
 OUTPUT
-
+```
 create_groups method is defined
-
+```
 Testing
-
+```
 groups = [
     {
         'name': 'Admin',
@@ -239,9 +272,9 @@ try :
 except Exception as e:
   print(e)
   print("please defined method create_groups")
-
+```
 OUTPUT
-
+```
 Creating group: Admin
 {
   "id": "admin_b8f763fe-1642-4875-aed0-a5fa422bc631",
@@ -272,11 +305,15 @@ Creating group: Gateway User
   "ownerId": "vgadag@iu.edu"
 }
 Created group id of Gateway User: gateway_user_1f02cbf8-e9ae-4f9d-b9c8-e11349212741
+```
+
 Alocate users to groups
 
 Admin : alice, audery
 Read only admin : sophia,abelota
 Gateway User : abgaill, adalee
+
+```
 def allocate_users_to_groups(user_group_mapping):
     for usr_map in user_group_mapping:
       try:
@@ -293,12 +330,14 @@ def allocate_users_to_groups(user_group_mapping):
         print(e)
         print("User allocation error")
 print("allocate_users_to_groups method is defined")
+```
+
 OUTPUT
 
 allocate_users_to_groups method is defined
 
 Testing
-
+```
 user_group_mapping = [
     {
         'group_name': 'Admin',
@@ -330,13 +369,16 @@ try:
   allocate_users_to_groups(user_group_mapping)
 except Exception:
   print("please defined method allocate_users_to_groups")
+```
+
 OUTPUT
-
+```
 Assigning user alice to group Admin { "status": true } Assigning user audrey to group Admin { "status": true } Assigning user sophia to group Read Only Admin { "status": true } Assigning user abelota to group Read Only Admin { "status": true } Assigning user abigaill to group Gateway User { "status": true } Assigning user adalee to group Gateway User { "status": true }
-
+```
 Create group hierarchy
 
 Assign Admin group as a child of Read Only Admin group
+```
 def allocate_child_group_to_parent_group(gr_gr_mapping):
     for gr_map in gr_gr_mapping:
       try:
@@ -349,12 +391,14 @@ def allocate_child_group_to_parent_group(gr_gr_mapping):
       except Exception:
         print("Child group allocation error")
 print("allocate_child_group_to_parent_group method is defined")
+```
+
 OUTPUT
 
 allocate_child_group_to_parent_group method is defined
 
 Testing
-
+```
 child_gr_parent_gr_mapping = [
     {
         "child_name": 'Admin',
@@ -366,6 +410,8 @@ try:
   allocate_child_group_to_parent_group(child_gr_parent_gr_mapping)
 except Exception:
   print("please defined method allocate_child_group_to_parent_group")
+```
+
 OUTPUT
 
 Assigning child group Admin to parent group Read Only Admin
@@ -374,6 +420,8 @@ Create Permissions
 
 WRITE
 READ
+
+```
 def create_permissions(permissions):
     for perm in permissions:
         print("Creating permission " + perm['id'])
@@ -386,12 +434,15 @@ def create_permissions(permissions):
         except Exception:
            print("Permission may be already created")
 print("create_permissions method is defined")
+```
+
 OUTPUT
 
 create_permissions method is defined
 
 Testing
 
+```
 permissions = [
     {
         'id': 'READ',
@@ -408,16 +459,22 @@ try :
   create_permissions(permissions)
 except Exception:
   print("please defined method create_permissions")
-OUTPUT
+```
 
+OUTPUT
+```
 Creating permission READ
 Creating permission WRITE
+```
+
 Create entity type
 
 Categorization of entities (digital objects) you want to share
 
 Project
 Experiment
+
+```
 def create_entity_types(entity_types):
     for type in entity_types:
         print("Creating entity types " + type['id'])
@@ -430,12 +487,14 @@ def create_entity_types(entity_types):
         except Exception:
           print("Entity type may be already created")
 print("create_entity_types method is defined")
+```
+
 OUTPUT
 
 create_entity_types method is defined
 
 Testing
-
+```
 entity_types = [
     {
         'id': 'PROJECT',
@@ -452,7 +511,10 @@ try :
   create_entity_types(entity_types)
 except Exception:
   print("please defined method create_entity_types")
-OUTPUT
+```
 
+OUTPUT
+```
 Creating entity types PROJECT
 Creating entity types EXPERIMENT
+```
