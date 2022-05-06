@@ -34,10 +34,10 @@ After updating all the above details, we will be getting the below file:
 
 ```
 [controllers]
-js2-154-102.jetstream-cloud.org
+js2-165-154.jetstream-cloud.org
 
 [agents]
-js2-154-102.jetstream-cloud.org
+js2-165-154.jetstream-cloud.org
 
 [rke_cluster:children]
 controllers
@@ -46,7 +46,7 @@ agents
 [all:vars]
 ansible_ssh_port=22
 ansible_user='exouser'
-ansible_user_password='LUKE AWN CRAM SHOE GIRL BOOT HERO EVIL OWLY WOK YEAH'
+ansible_user_password='TATE DIME MOW DUAL TO MALL FAKE MAIL BIG OR WISE'
 ansible_ssh_extra_args='-o StrictHostKeyChecking=no'
 ansible_ssh_private_key_file=/Users/krgunt/.ssh/id_rsa
 ```
@@ -73,7 +73,7 @@ helm repo update
 ```
 After the running the below command, it takes some time for the cluster to be started
 ```
-helm install -n cattle-system rancher rancher/rancher --set hostname=js2-154-102.jetstream-cloud.org --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="krgunt@iu.edu" --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
+helm install -n cattle-system rancher rancher/rancher --set hostname=js2-165-154.jetstream-cloud.org --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="krgunt@iu.edu" --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
 ```
 
 ```
